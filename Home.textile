@@ -16,3 +16,7 @@ Welcome to the redis wiki!
 "Redis tutorial, April 2010":http://simonwillison.net/static/2010/redis-tutorial/
 
 "rediscookbook":http://rediscookbook.org/
+
+
+"ProtocolSpecification":http://code.google.com/p/redis/wiki/ProtocolSpecification
+
