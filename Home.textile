@@ -3,3 +3,8 @@ Welcome to the redis wiki!
 "http://redis.io/":http://redis.io/
 
 [[Source Hacking Map]]
+
+
+"Some article About redis die":http://www.hoterran.info/tag/redis
+
+
