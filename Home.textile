@@ -9,4 +9,7 @@ Welcome to the redis wiki!
 
 "Everything about Redis 2.4":http://antirez.com/post/everything-about-redis-24.html
 
+"Redis资料汇总专题":http://blog.nosqlfan.com/html/3537.html
+
+"节约内存：Instagram的Redis实践":http://blog.nosqlfan.com/html/3379.html
 
