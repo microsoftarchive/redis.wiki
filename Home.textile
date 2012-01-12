@@ -5,6 +5,6 @@ Welcome to the redis wiki!
 [[Source Hacking Map]]
 
 
-"Some article About redis die":http://www.hoterran.info/tag/redis
+"Some article About redis die(Chinese)":http://www.hoterran.info/tag/redis
 
 
