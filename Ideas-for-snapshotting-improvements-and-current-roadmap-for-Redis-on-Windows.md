@@ -5,7 +5,7 @@ Comment, suggestions and new ideas are welcome!
 
 ## Current Plan
 
-### 1.	Serialize the snapshot to memory buffer on a background thread, then write the buffer to disk.  The event-loop blocks on writes while the snapshot is serialized to memory buffer.
+### 1.	[Current Master Branch] Serialize the snapshot to memory buffer on a background thread, then write the buffer to disk.  The event-loop blocks on writes while the snapshot is serialized to memory buffer.
 
 The patch we released in Dec was based on a very simple but potentially inefficient solution: it blocks the event-loop thread while the entire dataset is serialized to disk.  The prototype that is available in “background_snapshot” branch is based on a very straightforward improvement: start a background thread, which serializes the snapshot to memory buffer first, and then saves that buffer to disk. While the dataset is serialized to memory on the background thread the event-loop thread is unblocked for all reads and blocked only at the first write (until the serialization to memory buffer is completed).  Once the snapshot is serialized the event loop is unblocked (in case it was blocked on a write), and the buffer is written to disk.
 
@@ -19,7 +19,7 @@ The patch we released in Dec was based on a very simple but potentially ineffici
 * Blocking for several hundred milliseconds might still not be acceptable on writes.
 * Extra memory requirements to hold the temporary snapshot buffer.
 
-### 2.	Next release: Serialize on a thread, and do user-level copy-on-write
+### 2.	[bksavecow branch] Serialize on a thread, and do user-level copy-on-write
 
 For the next release we are thinking of improving the snapshotting process by mimicking copy-on-write (Linux’s Fork()) at the application level. The basic idea is to serialize the dataset on a thread (so that the event-loop thread is not blocked), and create copies of objects that are being modified (while the serialization is happening).
 
