@@ -7,6 +7,9 @@ You can check our current thinking and plan at [Ideas for snapshotting improveme
 
 Suggestions, comments and new ideas are all welcome!.
 
+# Testing
+[REDIS Stress Test Report - Phase I]https://github.com/MSOpenTech/redis/wiki/REDIS-Stress-Test-Report-%E2%80%93-Phase-I)
+
 # Contribute
 
 You can contribute by reviewing and sending feedback on code checkins, suggesting and trying out new features as they are implemented, submit bugs and help us verify fixes as they are checked in, as well as [submit code fixes or code contributions](https://github.com/MSOpenTech/redis/wiki/Contribute) of your own.
