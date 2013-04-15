@@ -18,11 +18,17 @@ This report describes the test strategy and results of testing the completeness 
 
 * Client-server configurations:
  * 1 master - 0 slaves - 4 clients (4 clients per server)
-![Redis Test Configuration 1](https://github.com/MSOpenTech/wiki/images/conf1.png)
+
+![Redis Test Configuration 1](https://raw.github.com/wiki/MSOpenTech/redis/images/conf1.png)
+
  * 1 master - 2 slaves - 4 clients (2 clients per server)
-![Redis Test Configuration 2](https://github.com/MSOpenTech/wiki/images/conf2.png)
+
+![Redis Test Configuration 2](https://raw.github.com/wiki/MSOpenTech/redis/images/conf2.png)
+
  * 1 master - 4 slaves - 4 clients (1 client  per server)
-![Redis Test Configuration 3](https://github.com/MSOpenTech/wiki/images/conf3.png)
+
+![Redis Test Configuration 3](https://raw.github.com/wiki/MSOpenTech/redis/images/conf3.png)
+
 # Testing Procedures
 Generally procedure can be described as follows:
 * While version < max
