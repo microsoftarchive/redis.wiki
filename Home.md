@@ -8,7 +8,7 @@ You can check our current thinking and plan at [Ideas for snapshotting improveme
 Suggestions, comments and new ideas are all welcome!.
 
 # Testing
-[REDIS Stress Test Report - Phase I]https://github.com/MSOpenTech/redis/wiki/REDIS-Stress-Test-Report-%E2%80%93-Phase-I)
+[REDIS Stress Test Report - Phase I](https://github.com/MSOpenTech/redis/wiki/REDIS-Stress-Test-Report-%E2%80%93-Phase-I)
 
 # Contribute
 
