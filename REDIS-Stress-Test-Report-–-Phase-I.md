@@ -119,7 +119,7 @@ Generally procedure can be described as follows:
 * Local machines - 1 day continuous run
   * All setups
    * All versions 
-* Local machines - 4 days continuous run
+* Local machines - 16 days continuous run
   * 1-4-4 setup
    * 2.6-32
    * 2.6-64
