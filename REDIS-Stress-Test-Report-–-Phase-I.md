@@ -124,6 +124,9 @@ Generally procedure can be described as follows:
    * 2.6-32
    * 2.6-64
 
+# Redis.conf
+Redis configuration file used for both Master and Replicas can be found [here](https://github.com/MSOpenTech/redis/wiki/testing/redis.conf.md)
+
 # Bugs found
  * Server crash due to closing empty handle
  * Wrong console memory reporting (initially assumed as memory leak).
