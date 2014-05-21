@@ -1,4 +1,4 @@
-# Welcome to the Redis on Windows project
+# Welcome Redis on Windows
 
 Our goal is to provide a solution for developers that want to use Redis on Windows. 
 
