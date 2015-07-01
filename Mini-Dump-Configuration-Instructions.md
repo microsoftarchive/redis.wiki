@@ -9,4 +9,4 @@ Here is an example of how the registry key should look like:
 
 After a redis-server.exe crash, a .dmp file will be present in the crash dump folder, the name of the file will be redis-server.exe.1234.dmp (where 1234 is the process id of the redis-server.exe instance that crashed).
 
-Please zip the .dmp file, uploaded somewhere it can be shared (dropbox, your personal github, etc.)  and [report the issue](https://github.com/MSOpenTech/redis/wiki/Submitting-an-Issue).
+Please zip the .dmp file, upload it somewhere it can be shared (dropbox, your personal github, etc.)  and [report the issue](https://github.com/MSOpenTech/redis/wiki/Submitting-an-Issue).
