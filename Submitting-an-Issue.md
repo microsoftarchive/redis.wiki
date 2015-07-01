@@ -56,6 +56,12 @@ In some cases the BUG REPORT includes only the STACK TRACE section but not the I
 
 Report the crash by opening an issue at http://github.com/MSOpenTech/redis/issues
 
+## Enable the crash mini dump on Windows Server 2008 and later
+
+If you are experiencing redis-server crashes and the log isn't reporting the Stack Trace information, please enable the Windows crash mini dump report as explained in the following wiki page:
+
+[Mini Dump Configuration Instructions](https://github.com/MSOpenTech/redis/wiki/Mini-Dump-Configuration-Instructions)
+
 ## How to submit a generic issue
 
 When submitting an issue that doesn't have a BUG REPORT, please include the following information:
