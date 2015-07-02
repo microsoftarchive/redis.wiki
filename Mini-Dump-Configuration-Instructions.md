@@ -1,12 +1,31 @@
-Please follow these instructions to enable the crush dump report to be saved locally:
+To configure the Windows Error Reporting to save a mini dump locally, you can either:
 
-https://msdn.microsoft.com/en-us/library/windows/desktop/bb787181(v=vs.85).aspx
+- Create a .reg file with the following content:
 
-NOTE: set the folder path for the dump explicitly without using %LOCALAPPDATA% (for example c:\crashdumps)
+        Windows Registry Editor Version 5.00
+    
+        [HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps]
+        "DumpFolder"="c:\\crashdumps"
+        "DumpCount"=dword:0000000a
+        "DumpType"=dword:00000001
 
-Here is an example of how the registry key should look like:
+  and then import it into the registry.
+
+- Or add the registry key manually following these instructions:
+
+  https://msdn.microsoft.com/en-us/library/windows/desktop/bb787181(v=vs.85).aspx
+
+  NOTE: set the folder path for the dump explicitly without using %LOCALAPPDATA% (for example use c:\crashdumps)
+
+
+***
+
+Here is an example of the registry key after it has been created by importing the .reg file or by adding it manually :
+
 ![registry key](https://cloud.githubusercontent.com/assets/3206696/8451246/2bd56614-1fe2-11e5-866a-7deed045788c.png)
 
-After a redis-server.exe crash, a .dmp file will be present in the crash dump folder, the name of the file will be redis-server.exe.1234.dmp (where 1234 is the process id of the redis-server.exe instance that crashed).
+After a redis-server.exe crash, a .dmp file will be present in the crash dump folder.
 
-Please zip the .dmp file, upload it somewhere it can be shared (dropbox, your personal github, etc.)  and [report the issue](https://github.com/MSOpenTech/redis/wiki/Submitting-an-Issue).
+The name of the file will be `redis-server.exe.1234.dmp` (where 1234 is the pid of the redis-server.exe instance that crashed).
+
+  Please zip the .dmp file, upload it somewhere it can be shared (onedrive or dropbox or your personal github etc.)  and [report the issue](https://github.com/MSOpenTech/redis/wiki/Submitting-an-Issue).
