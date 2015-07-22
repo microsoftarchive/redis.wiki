@@ -9,7 +9,7 @@ During the installation select the following checkboxes:
  - Associate .rb and .rbw files with this Ruby installation
 
 After Ruby has been installed, you need to install the Redis client package for Ruby:
- - open a Command Prompt window and type `gem install Redis`
+ - open a Command Prompt window and type `gem install redis`
 
 The `gem` package manager will add the `redis-3.2.1.gem` to your Ruby installation.
 
