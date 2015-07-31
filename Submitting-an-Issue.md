@@ -9,7 +9,7 @@ Starting with the 2.8.21 release the built-in memory test is also available on R
 
     redis-server.exe --test-memory <megabytes>
 
-If the issue you are reporting is a crash, please take the time to run the memory test first.
+If the issue you are reporting is a crash, please take the time to run the Redis memory test first or even better the Windows Memory Diagnostic tool.
 
 ### Check the system paging file size
 Another common source of crashes on Windows is an inadequate size of the **system paging file**.
