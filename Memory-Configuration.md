@@ -1,4 +1,6 @@
-## Premise  
+## Premise
+
+**The following documentation applies to Redis on Windows 2.8.x, for 3.0.x please follow [this link](https://github.com/MSOpenTech/redis/wiki/Memory-Configuration-For-Redis-3.0).**
 
 The UNIX version of Redis relies on the system call fork() to perform point-in-time snapshots of the heap. In addition to the AOF and RDB backup mechanism, the master-slave synchronization and clustering features are  also dependent on fork(). Windows doesn't have a fork() API, so in order to simulate this behavior the Redis heap is placed in a memory mapped file that can be shared between the main Redis process and a child process.
 
