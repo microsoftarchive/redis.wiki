@@ -1,6 +1,6 @@
-Redis Cluster can be configured manually or through a Redis Cluster command line utility called `redis-trib`.
+Redis Cluster can be configured manually or through a Redis Cluster command line utility called [redis-trib](https://raw.githubusercontent.com/MSOpenTech/redis/3.0/src/redis-trib.rb).
 
-In order to run `redis-trib` you need to install Ruby and the Redis client for Ruby first. 
+In order to run [redis-trib](https://raw.githubusercontent.com/MSOpenTech/redis/3.0/src/redis-trib.rb) you need to install Ruby and the Redis client for Ruby first. 
 
 
 Download the Ruby installer from [here](http://rubyinstaller.org/downloads/).
